@@ -20,6 +20,7 @@
     --c4:#d18a32; /* VPN・Proxy */
     --c5:#5a6577; /* 位置情報 */
     --c6:#2f8f55; /* 統合・その他 */
+    --c7:#8a5cc7; /* 個人サイト */
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -127,7 +128,7 @@
 
 <footer>
   <div class="wrap">
-    <p><span class="count-total" id="total">0</span> サービス / 6 カテゴリ &nbsp;·&nbsp; リンクは <span id="today"></span> 時点で確認済み</p>
+    <p><span class="count-total" id="total">0</span> サービス / 7 カテゴリ &nbsp;·&nbsp; リンクは <span id="today"></span> 時点で確認済み</p>
     <p style="margin-top:8px">調査目的に応じて各サービスをご利用ください。利用は各サイトの規約に従ってください。</p>
   </div>
 </footer>
@@ -206,6 +207,15 @@ const DATA = [
       {name:"Check-Host", url:"https://check-host.net/", desc:"世界各地からping・DNS・IP情報・到達性を確認"},
       {name:"Have I Been Pwned", url:"https://haveibeenpwned.com/", desc:"メールアドレスの漏洩・侵害を確認できるサービス"},
       {name:"CrackStation", url:"https://crackstation.net/", desc:"ハッシュ値を辞書データベースで逆引きして解析"}
+    ]
+  },
+  {
+    cat:"個人サイト", color:"var(--c7)",
+    items:[
+      {name:"Cyber Security Learning Portal", url:"https://cyber-security-learning-article.vercel.app/", desc:"サイバーセキュリティの実践的な知識を学ぶための記事"},
+      {name:"Tools List · Update Checker", url:"https://toolsupdatechecker.vercel.app/", desc:"調査・解析ツール一覧"},
+      {name:"IP OSINT", url:"https://iposinttool.vercel.app/", desc:"IP OSINT"},
+      {name:"TX整形ツール", url:"https://tx-info-formatting-tool.vercel.app/", desc:"トランザクションのログを、報告書に貼れる書式に整えます"}
     ]
   }
 ];
